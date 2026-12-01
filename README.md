@@ -45,7 +45,7 @@ Built with Python, Tkinter and [Pillow](https://python-pillow.org). No account, 
 
 Run it from source (it takes about a minute). See [Run from source](#-run-from-source).
 
-## ✨ Features
+##  Features
 
 ### Adjust
 - **16 adjustments** in three groups:
@@ -135,14 +135,14 @@ pyphoto-editor/
     └── icon.ico
 ```
 
-## 🧠 Under the hood
+##  Under the hood
 
 - Adjustments and filters preview on a **downscaled proxy** of your photo, so sliders stay smooth even on large images. **Apply** re-runs the same pipeline on the full-resolution image.
 - Effect sizes (blur, clarity, pixelate, vignette) scale with the image dimensions, so the preview matches the saved result.
 - Only the **visible part** of the image is resampled while you zoom and pan.
 - Drawing and shapes are rendered **supersampled** for smooth edges.
 
-## 🛣 Ideas for the future
+##  Ideas for the future
 
 - [ ] Curves and levels
 - [ ] Layers
